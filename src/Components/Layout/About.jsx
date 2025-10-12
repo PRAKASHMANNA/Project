@@ -28,7 +28,7 @@ export default function About() {
             <img src="https://www.tigren.com/blog/wp-content/uploads/2021/11/ecommerce-design-strategies.png" alt="" className="img-fluid mt-4" />
           </div>
 
-          {/* Center Image */}
+         
           <div className="col-md-4 text-center">
             <img
               src="https://assets.aboutamazon.com/dims4/default/9f193cf/2147483647/strip/true/crop/1600x900+0+0/resize/1376x774!/format/webp/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F29%2F3e%2F626e792f4d08946ceea5adb6613e%2Fimg-8480.png"
