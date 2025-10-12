@@ -1,4 +1,4 @@
-import {  BrowserRouter, HashRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
 
 import Home from './Components/Layout/Home';
@@ -14,12 +14,12 @@ import PersonalInfo from './Components/User/PersonalInfo';
 import Order from './Components/User/Order';
 import Profile from './Components/User/Profile';
 import Footer from './Components/Layout/Footer';
-
-
+import Cart from './Components/User/Cart';
+import { CartProvider } from './Components/Context/CartContext';
 function App() {
   return (
-    
-      <HashRouter>
+    <CartProvider>
+      <BrowserRouter>
         <Navbar />
         <Routes>
           <Route path='/' element={<Home />} />
@@ -33,12 +33,12 @@ function App() {
             <Route path='order' element={<Order />} />
             <Route path='profile' element={<Profile />} />
           </Route>
-          
+           <Route path='/cart' element={<Cart />} /> 
           <Route path='*' element={<PageNotFound />} />
         </Routes>
         <Footer />
-      </HashRouter>
-   
+      </BrowserRouter>
+   </CartProvider>
   );
 }
 
