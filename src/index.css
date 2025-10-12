@@ -10,6 +10,11 @@
 .btn-card{
     background: linear-gradient(45deg, #00c6ff, #0072ff);
 }
+.btn-card:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
 .bg-products{
      background: linear-gradient(45deg,#78B9B5,#adb5bd);
 }
@@ -92,6 +97,14 @@
     margin: 0;
     padding: 0;
   }
+  .navbar-nav {
+    text-align: center;
+  }
+  .btn-card {
+    width: 100%;
+    margin-top: 5px;
+  }
+
 
   .landing-wrapper, .bg-login, .bg-registration, .bg-productdetails, .bg-pagenotfound, .bg-personalInfo {
     min-height: 100vh; 
@@ -109,4 +122,8 @@
     flex-direction: column;
     padding: 10px 0; 
   }
+}
+.badge {
+  font-size: 0.7rem;
+  padding: 4px 6px;
 }
