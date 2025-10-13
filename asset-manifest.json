@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Project/static/css/main.93084a14.css",
-    "main.js": "/Project/static/js/main.0e262968.js",
+    "main.css": "/Project/static/css/main.f967b6ab.css",
+    "main.js": "/Project/static/js/main.f2377a55.js",
     "static/media/shopping2.jpg": "/Project/static/media/shopping2.43511824899b11b12b82.jpg",
     "static/media/shopping1.jpg": "/Project/static/media/shopping1.ec8f5f50c31aa1d1b768.jpg",
     "static/media/cart.jpg": "/Project/static/media/cart.2c1dd2089962e8cfe480.jpg",
@@ -18,11 +18,11 @@
     "index.html": "/Project/index.html",
     "static/media/arrow_left.svg": "/Project/static/media/arrow_left.db6e2d88c7c35a775ce4.svg",
     "static/media/arrow_right.svg": "/Project/static/media/arrow_right.f7c6ac6d310d3b82f0a0.svg",
-    "main.93084a14.css.map": "/Project/static/css/main.93084a14.css.map",
-    "main.0e262968.js.map": "/Project/static/js/main.0e262968.js.map"
+    "main.f967b6ab.css.map": "/Project/static/css/main.f967b6ab.css.map",
+    "main.f2377a55.js.map": "/Project/static/js/main.f2377a55.js.map"
   },
   "entrypoints": [
-    "static/css/main.93084a14.css",
-    "static/js/main.0e262968.js"
+    "static/css/main.f967b6ab.css",
+    "static/js/main.f2377a55.js"
   ]
 }
